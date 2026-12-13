@@ -8,7 +8,7 @@ image: /assets/images/NACA6412PC.png
 
 The primary goal was to design a rotor that maximizes power extraction near wind speeds that contribute most significantly to long-term power production, while staying within the operation and geometric limits of the Big Blue wind tunnel. We were given that the turbine should be designed for an environment where the wind follows a velocity distribution well described by a Weibull probability distribution, as shown in the figure. 
 
-![Weibull PDF]({{ "/assets/images/BladeCAD.png" | relative_url }}){: .inline-image-l}
+![Weibull PDF]({{ "/assets/images/WeibullPDF.png" | relative_url }}){: .inline-image-l}
 
 We were given blade #7 during lab #4, and we were told it had the tapering and twisting that appeared to make it optimal. We decided to use the blade #7 geometry, but change the airfoil from a NACA 4412 to a NACA 6412. Our hypothesis was that increasing camber would increase the lift to drag ratio, thus increasing the power output. 
 
