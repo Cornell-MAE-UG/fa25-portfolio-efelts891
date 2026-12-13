@@ -10,9 +10,7 @@ The primary goal was to design a rotor that maximizes power extraction near wind
 
 We were given that the turbine should be designed for an environment where the wind follows a velocity distribution well described by a Weibull probability distribution, as shown in the figure below.
 
-<div class="project-image">
-  <img src="{{ '/assets/images/WeibullPDF.png' | relative_url }}" alt="Weibull Probability Distribution">
-</div>
+![Weibull Probability Distribution]({{ '/assets/images/WeibullPDF.png' | relative_url }}){: .align-center}
 
 We were given blade #7 during Lab #4, and we were told it had the tapering and twisting that appeared to make it optimal. We decided to use the blade #7 geometry but change the airfoil from a NACA 4412 to a NACA 6412.
 
@@ -26,13 +24,9 @@ At similar wind speeds of 4.6 m/s for the NACA 4412 and 4.78 m/s for the NACA 64
 
 These results are plotted below. Although we were expected to see a larger difference in power output, the small improvement showed that our blade was slightly more optimal for the given wind speed than the benchmark blade.
 
-<div class="project-image">
-  <img src="{{ '/assets/images/NACA6412PC.png' | relative_url }}" alt="Power curves for NACA6412">
-</div>
+![Power curves for NACA6412]({{ '/assets/images/NACA6412PC.png' | relative_url }}){: .align-center}
 
-<div class="project-image">
-  <img src="{{ '/assets/images/PCat4.6mpers.png' | relative_url }}" alt="Comparison with benchmark power curves">
-</div>
+![Comparison with benchmark]({{ '/assets/images/PCat4.6mpers.png' | relative_url }}){: .align-center}
 
 For this project, I contributed to deciding on the airfoil shape, structurally modeling the wind turbine in an engineering model, and creating the experimental protocol for testing.
 
